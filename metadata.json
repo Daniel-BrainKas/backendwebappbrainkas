@@ -1,0 +1,5 @@
+
+{
+  "name": "BrainKas",
+  "description": "A web application focused on user authentication with Firebase and a Go backend, featuring an AI financial assistant powered by Gemini. This version (V1) implements the complete authentication flow and the AI chat interface."
+}
